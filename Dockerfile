@@ -1,4 +1,4 @@
-FROM golang:1.26-alpine 
+FROM golang:1.22-alpine 
 # Я думаю для такого проекта подойдет alpine, + он легкий
 WORKDIR /app
 
